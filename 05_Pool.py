@@ -8,7 +8,7 @@ import mysql.connector
 mydb = mysql.connector.connect(
     host = "localhost",
     user = "root",
-    password = "Mban@123",
+    password = "****",
     database = "mydata"
 )
 
@@ -30,7 +30,7 @@ db_pool = pooling.MySQLConnectionPool(
     pool_size=5,
     host = "localhost",
     user = "root",
-    password = "Mban@123",
+    password = "****",
     database = "mydata"
 )
 
@@ -62,7 +62,7 @@ dp_pool = pooling.MySQLConnectionPool(
     pool_size=5,
     host="localhost",
     user="root",
-    password = "Mban@123",
+    password = "****",
     database="mydata"
 )
 
@@ -95,7 +95,7 @@ db_pool = pooling.MySQLConnectionPool(
     pool_size=5,
     host="localhost",
     user="root",
-    password="Mban@123",
+    password="****",
     database="mydata"
 )
 
